@@ -1,4 +1,4 @@
-#Supported Functions 
+# Supported Functions 
 This project consists of 2 public classes, WGraph_DS (representation of the weighted graph itself) and WGraph_Algo (representations of the algorithmic queries on the graph), the classes supports the following functions: 
 
 `getV() - returns all the vertices, in O(1) time complexity.
