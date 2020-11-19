@@ -3,14 +3,13 @@ This project consists of 2 public classes, WGraph_DS (representation of the weig
 
 ## WGraph_DS
 getV() - returns all the vertices, in O(1) time complexity.<br/>
-getV(node_id) - return all the vertices connected to the a node provided by the node_id
-hasEdge() - checks if 2 nodes are connected in the graph, in O(1) time complexity.
-getEdge() - return the weight of the edge between 2 nodes (if exists)
-addNode() - adds a new node to the graph, in O(1) time complexity.
-conncet() - connects two vertices in the graph by an edge with a provided weight, in O(1) time complexity.
-removeNode() - removes a node from the graph, in O(n) time complexity, when n is the number of vertices in the graph.
-removeEdge() - removes an edge between 2 nodes in the graph in O(1) time complexity.
-WGraph_Algo
+getV(node_id) - return all the vertices connected to the a node provided by the node_id. <br/>
+hasEdge() - checks if 2 nodes are connected in the graph, in O(1) time complexity.<br/>
+getEdge() - return the weight of the edge between 2 nodes (if exists).<br/>
+addNode() - adds a new node to the graph, in O(1) time complexity.<br/>
+conncet() - connects two vertices in the graph by an edge with a provided weight, in O(1) time complexity.<br/>
+removeNode() - removes a node from the graph, in O(n) time complexity, when n is the number of vertices in the graph.<br/>
+removeEdge() - removes an edge between 2 nodes in the graph in O(1) time complexity.<br/>
 
 ## WGraph_Algo
 isConnected() - check if the graph is connected, meaning the is a path between every 2 nodes in the graph.
