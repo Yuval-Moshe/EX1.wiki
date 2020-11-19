@@ -2,7 +2,7 @@
 This project consists of 2 public classes, WGraph_DS (representation of the weighted graph itself) and WGraph_Algo (representations of the algorithmic queries on the graph), the classes supports the following functions: 
 
 ## WGraph_DS
-getV() - returns all the vertices, in O(1) time complexity.
+getV() - returns all the vertices, in O(1) time complexity.<br/>
 getV(node_id) - return all the vertices connected to the a node provided by the node_id
 hasEdge() - checks if 2 nodes are connected in the graph, in O(1) time complexity.
 getEdge() - return the weight of the edge between 2 nodes (if exists)
