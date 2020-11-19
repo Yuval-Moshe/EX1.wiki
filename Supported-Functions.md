@@ -9,7 +9,7 @@ addNode() - adds a new node to the graph, in O(1) time complexity.
 conncet() - connects two vertices in the graph by an edge with a provided weight, in O(1) time complexity.
 removeNode() - removes a node from the graph, in O(n) time complexity, when n is the number of vertices in the graph.
 removeEdge() - removes an edge between 2 nodes in the graph in O(1) time complexity.
-WGraph_Algo
+WGraph_Algo'
 
 
 isConnected() - check if the graph is connected, meaning the is a path between every 2 nodes in the graph.
