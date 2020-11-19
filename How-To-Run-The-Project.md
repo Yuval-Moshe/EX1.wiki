@@ -2,7 +2,7 @@
 In order to run or use this project, you'll first need to use some Java IDEA (Intellij, Elipse, VS Code, etc') and have Git Bash installed on your computer, then please follow these steps:
 
 1.In your web browser, navigate to this project main directory on Github in the section "Code"
-2.Find the green "Copy" button on the right corner of the GitHub files viewer and press on it. 
+2. Find the green "Copy" button on the right corner of the GitHub files viewer and press on it. 
 3. Copy the shown HTTPS link.
 4. Open in your IDEA the directory that on it you wish to import the project
 5. Open the terminal and type "git clone" + paste the copied HTTPS link of the project 
