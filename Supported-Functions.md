@@ -1,0 +1,19 @@
+#Supported Functions 
+This project consists of 2 public classes, WGraph_DS (representation of the weighted graph itself) and WGraph_Algo (representations of the algorithmic queries on the graph), the classes supports the following functions: 
+
+`getV() - returns all the vertices, in O(1) time complexity.
+getV(node_id) - return all the vertices connected to the a node provided by the node_id
+hasEdge() - checks if 2 nodes are connected in the graph, in O(1) time complexity.
+getEdge() - return the weight of the edge between 2 nodes (if exists)
+addNode() - adds a new node to the graph, in O(1) time complexity.
+conncet() - connects two vertices in the graph by an edge with a provided weight, in O(1) time complexity.
+removeNode() - removes a node from the graph, in O(n) time complexity, when n is the number of vertices in the graph.
+removeEdge() - removes an edge between 2 nodes in the graph in O(1) time complexity.
+WGraph_Algo
+
+
+isConnected() - check if the graph is connected, meaning the is a path between every 2 nodes in the graph.
+shortestPath() - returns the shortest path by weight (if exists) between 2 nodes in the graph by preforming the Dijkstra algorithm (view attaches video in links for source)
+shortestPathDist() - returns the distance of the shortest path by weight (if exists) between 2 nodes in the graph by using the shortestPath() function to find the weight of the returned path.
+save() - allows saving the current WGA's graph in a file that can be later loaded back.
+load() - allows loading a graph from a file, and initialize them if loaded successfully to the WGA.`
