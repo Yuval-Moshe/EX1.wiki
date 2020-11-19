@@ -6,4 +6,4 @@
 
 For further explanation about the weighted and undirected graph, you can view the following resource: 
 - [Weighted Graph Explanation](https://hyperskill.org/learn/step/5645])
-- [Undirected Graph Explanation] (https://mathinsight.org/definition/undirected_graph#:~:text=An%20undirected%20graph%20is%20graph,is%20called%20a%20directed%20graph.)
+- [Undirected Graph Explanation](https://mathinsight.org/definition/undirected_graph#:~:text=An%20undirected%20graph%20is%20graph,is%20called%20a%20directed%20graph.)
